@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register for Transportation</title>
+    <script src="{{ url_for('static', filename='js/register.js') }}" defer></script>
+    <style>
+        body { font-family: "Segoe UI", sans-serif; text-align: center; background: #f8f9fa; }
+        h1 { background-color: burlywood; color: white; padding: 20px; }
+        select, input, button { margin: 10px; padding: 10px; border-radius: 5px; }
+        button { background: #0047ab; color: white; border: none; cursor: pointer; }
+        button:hover { background: #003580; }
+    </style>
+</head>
+<body>
+    <h1>Register for College Bus</h1>
+
+    <button id="loadRoutes" onclick="register.js">Load Available Routes</button>
+ 
+    <div id="routeContainer" style="display:visible;">
+        <label>Select Route:</label>
+        <select id="routeSelect"></select>
+    </div>
+
+    <div id="formContainer" style="display:visible;">
+        <form id="registerForm">
+            <input type="text" name="name" placeholder="Full Name" required><br>
+            <input type="email" name="email" placeholder="Email" required><br>
+            <input type="text" name="phone" placeholder="Phone Number" required><br>
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>
+
+

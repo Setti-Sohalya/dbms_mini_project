@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambridge Krpuram Transportation Guide</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+            text-align: center;
+        }
+
+        header {
+            background-color: burlywood;
+            color: white;
+            padding: 20px 10px;
+            font-size: 1.8rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        .bus-section {
+            margin: 30px auto;
+            max-width: 900px;
+        }
+
+        .bus-section img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .action-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px 30px;
+            width: 260px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .action-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+        }
+
+        .action-card p {
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+
+        .action-card button {
+            background-color: #545659;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.95rem;
+            transition: background-color 0.2s;
+        }
+
+        .action-card button:hover {
+            background-color: #252627;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 15px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Welcome to Cambridge Krpuram's Transportation Guide
+    </header>
+
+    <div class="bus-section">
+        <img src="{{ url_for('static', filename='bus.jpg') }}" 
+     alt="School Bus" 
+     class="img-fluid rounded shadow" 
+     style="width: 400px; display:block; margin:auto;">
+    </div>
+
+    <div class="actions">
+        <div class="action-card">
+            <p>Already a passenger?</p>
+            <button onclick="location.href='/passenger'">Passenger Details</button>
+        </div>
+        <div class="action-card">
+            <p>Want to use the college bus?</p>
+            <button onclick="location.href='/register'">Please Register</button>
+        </div>
+        <div class="action-card">
+            <p> have a look at our crew</p>
+            <button onclick="location.href='/crew-details'">our crew</button>
+
+        </div>
+    </div>
+
+    <footer>
+        © 2025 Cambridge Krpuram | All Rights Reserved
+    </footer>
+
+</body>
+</html>

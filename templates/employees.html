@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employees</title>
+</head>
+<body>
+    <h1>Employee List</h1>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Designation</th>
+            <th>Contact_no</th>
+            <th>license_no</th>
+            <th>join_date</th>
+            <th>Salary</th>
+
+        </tr>
+        {% for emp in employees %}
+        <tr>
+            <td>{{ emp.emp_id }}</td>
+            <td>{{ emp.name }}</td>
+            <td>{{ emp.designation}}</td>
+            <td>{{ emp.contact_no}}</td>
+            <td>{{ emp.license_no}}</td>
+            <td>{{ emp.join_date}}</td>
+            <td>{{ emp.salary }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crew • Vehicle • Route</title>
+    <style>
+        table {
+            width: 95%;
+            margin: auto;
+            border-collapse: collapse;
+            margin-top: 30px;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #d2a679;
+            font-weight: bold;
+        }
+        h2 {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 28px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Crew, Vehicle & Route Information</h2>
+
+<table>
+    <tr>
+        <th>Employee</th>
+        <th>Designation</th>
+        <th>Contact</th>
+        <th>Vehicle ID</th>
+        <th>Vehicle Type</th>
+        <th>Status</th>
+        <th>Capacity</th>
+        <th>Route</th>
+        <th>Start</th>
+        <th>End</th>
+    </tr>
+
+    {% for row in data %}
+    <tr>
+        <td>{{ row.employee_name }}</td>
+        <td>{{ row.designation }}</td>
+        <td>{{ row.contact_no }}</td>
+        <td>{{ row.vehicle_id }}</td>
+        <td>{{ row.vehicle_type }}</td>
+        <td>{{ row.status }}</td>
+        <td>{{ row.vehicle_capacity }}</td>
+        <td>{{ row.route_name }}</td>
+        <td>{{ row.start_point }}</td>
+        <td>{{ row.end_point }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+</body>
+</html>
+
+
+
